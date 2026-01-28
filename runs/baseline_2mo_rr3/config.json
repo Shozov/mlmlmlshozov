@@ -1,0 +1,37 @@
+{
+  "run_id": "baseline_2mo_rr3",
+  "timestamp": "2026-01-26T17:31:59.789182+00:00",
+  "months": 2,
+  "sl_pct": 0.5,
+  "tp_pct": 1.5,
+  "rr": 3.0,
+  "leverage": 10,
+  "margin_per_trade_pct": 10.0,
+  "taker_fee_pct": 0.04,
+  "slippage_bps": 5,
+  "model_params": {
+    "num_leaves": 8,
+    "max_depth": 3,
+    "min_child_samples": 500,
+    "learning_rate": 0.05
+  },
+  "total_bars": 86400,
+  "date_range": {
+    "start": "2025-01-01T00:00:00",
+    "end": "2025-03-01T23:59:00"
+  },
+  "feature_cols": [
+    "return_5",
+    "return_10",
+    "return_20",
+    "return_50",
+    "atr_pct",
+    "rsi_14",
+    "volatility_20",
+    "ma_slope_20",
+    "ma_slope_50",
+    "volume_ratio_20",
+    "hour_sin",
+    "hour_cos"
+  ]
+}

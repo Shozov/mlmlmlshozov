@@ -1,0 +1,11 @@
+{
+  "run_id": "exp_rr2_2mo",
+  "timestamp": "2026-01-26T17:34:17.063510+00:00",
+  "hypothesis": "H2: RR=1:2 requires WR=33.3% but less fees per profit",
+  "sl_pct": 0.5,
+  "tp_pct": 1.0,
+  "rr": 2.0,
+  "leverage": 10,
+  "taker_fee_pct": 0.04,
+  "slippage_bps": 5
+}

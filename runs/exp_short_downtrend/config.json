@@ -1,0 +1,11 @@
+{
+  "run_id": "exp_short_downtrend",
+  "timestamp": "2026-01-26T17:35:55.909465+00:00",
+  "hypothesis": "H3: SHORT only in downtrend (38.5% WR in research)",
+  "sl_pct": 0.5,
+  "tp_pct": 1.5,
+  "rr": 3.0,
+  "direction": "SHORT",
+  "filter": "downtrend only (MA20 < MA50 < MA100)",
+  "leverage": 10
+}

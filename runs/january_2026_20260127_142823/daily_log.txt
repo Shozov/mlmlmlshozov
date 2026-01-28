@@ -1,0 +1,779 @@
+================================================================================
+JANUARY 2026 TRADING LOG
+================================================================================
+Position: $10.0 margin, 50x leverage = $500.0 notional
+TP: 3.0%, SL: 1.0%
+================================================================================
+
+
+============================================================
+=== 2026-01-01 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [01:08] SHORT entry @ $2982.99
+          Pattern: Exhaustion, RSI: 76.0
+  [23:59] EXIT @ $3002.49 -- EOD
+          PnL: $-3.92 (-0.78%) [LOSS]
+          Hold: 22875 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 0W/1L, PnL: $-3.92
+    ASIA: 1 trades, $-3.92
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-02 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [03:15] SHORT entry @ $3014.55
+          Pattern: Exhaustion, RSI: 80.0
+  [09:10] EXIT @ $3044.70 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 5917 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [10:17] SHORT entry @ $3066.04
+          Pattern: Exhaustion, RSI: 82.3
+  [14:50] EXIT @ $3096.70 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 4554 bars
+
+  [14:50] SHORT entry @ $3080.60
+          Pattern: Exhaustion, RSI: 86.3
+  [14:50] EXIT @ $3111.41 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 1 bars
+
+  [15:37] SHORT entry @ $3079.57
+          Pattern: Exhaustion, RSI: 82.4
+  [16:15] EXIT @ $3110.37 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 632 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 4 trades, 0W/4L, PnL: $-22.60
+    ASIA: 1 trades, $-5.65
+    EUROPE: 3 trades, $-16.95
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-03 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:03] SHORT entry @ $3127.15
+          Pattern: Exhaustion, RSI: 76.6
+  [23:59] EXIT @ $3125.47 -- EOD
+          PnL: $-0.38 (-0.08%) [LOSS]
+          Hold: 23973 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 0W/1L, PnL: $-0.38
+    ASIA: 1 trades, $-0.38
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-04 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:08] SHORT entry @ $3144.81
+          Pattern: Exhaustion, RSI: 83.6
+  [23:59] EXIT @ $3143.32 -- EOD
+          PnL: $-0.41 (-0.08%) [LOSS]
+          Hold: 23883 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 0W/1L, PnL: $-0.41
+    ASIA: 1 trades, $-0.41
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-05 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:45] SHORT entry @ $3153.99
+          Pattern: Exhaustion, RSI: 79.2
+  [01:07] EXIT @ $3185.53 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 370 bars
+
+  [01:08] SHORT entry @ $3186.88
+          Pattern: Exhaustion, RSI: 78.4
+  [01:39] EXIT @ $3218.75 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 514 bars
+
+  [01:43] SHORT entry @ $3209.30
+          Pattern: Exhaustion, RSI: 75.5
+  [20:03] EXIT @ $3241.39 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 18347 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 3 trades, 0W/3L, PnL: $-16.95
+    ASIA: 3 trades, $-16.95
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-06 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:56] SHORT entry @ $3214.90
+          Pattern: Exhaustion, RSI: 79.9
+  [06:44] EXIT @ $3247.05 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 5803 bars
+
+  [06:46] SHORT entry @ $3250.00
+          Pattern: Exhaustion, RSI: 93.2
+  [14:12] EXIT @ $3282.50 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 7437 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [14:16] SHORT entry @ $3282.05
+          Pattern: Exhaustion, RSI: 86.9
+  [18:00] EXIT @ $3183.59 -- TP
+          PnL: +$14.35 (+2.87%) [WIN]
+          Hold: 3737 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 3 trades, 1W/2L, PnL: +$3.05
+    ASIA: 2 trades, $-11.30
+    EUROPE: 1 trades, $14.35
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-07 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [02:43] SHORT entry @ $3260.64
+          Pattern: Exhaustion, RSI: 76.9
+  [14:31] EXIT @ $3162.82 -- TP
+          PnL: +$14.35 (+2.87%) [WIN]
+          Hold: 11811 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 1W/0L, PnL: +$14.35
+    ASIA: 1 trades, $14.35
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-08 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:44] SHORT entry @ $3165.95
+          Pattern: Exhaustion, RSI: 82.9
+  [14:05] EXIT @ $3070.97 -- TP
+          PnL: +$14.35 (+2.87%) [WIN]
+          Hold: 13359 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [15:27] SHORT entry @ $3101.70
+          Pattern: Exhaustion, RSI: 75.2
+  [17:51] EXIT @ $3132.72 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 2399 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 2 trades, 1W/1L, PnL: +$8.70
+    ASIA: 1 trades, $14.35
+    EUROPE: 1 trades, $-5.65
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-09 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:13] SHORT entry @ $3111.27
+          Pattern: Exhaustion, RSI: 77.9
+  [01:29] EXIT @ $3142.38 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 1268 bars
+
+  [01:51] SHORT entry @ $3101.82
+          Pattern: Exhaustion, RSI: 82.0
+  [15:29] EXIT @ $3132.84 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 13640 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [15:29] SHORT entry @ $3126.52
+          Pattern: Exhaustion, RSI: 91.1
+  [23:59] EXIT @ $3087.15 -- EOD
+          PnL: +$5.65 (+1.13%) [WIN]
+          Hold: 8526 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 3 trades, 1W/2L, PnL: $-5.65
+    ASIA: 2 trades, $-11.30
+    EUROPE: 1 trades, $5.65
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-10 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:35] SHORT entry @ $3087.08
+          Pattern: Exhaustion, RSI: 85.8
+  [23:59] EXIT @ $3085.47 -- EOD
+          PnL: $-0.39 (-0.08%) [LOSS]
+          Hold: 23436 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 0W/1L, PnL: $-0.39
+    ASIA: 1 trades, $-0.39
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-11 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:56] SHORT entry @ $3091.49
+          Pattern: Exhaustion, RSI: 86.2
+  [14:58] EXIT @ $3122.40 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 14041 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 0W/1L, PnL: $-5.65
+    ASIA: 1 trades, $-5.65
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-12 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:19] SHORT entry @ $3122.43
+          Pattern: Exhaustion, RSI: 78.9
+  [02:46] EXIT @ $3153.65 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 2450 bars
+
+  [03:14] SHORT entry @ $3168.60
+          Pattern: Exhaustion, RSI: 76.0
+  [14:24] EXIT @ $3073.54 -- TP
+          PnL: +$14.35 (+2.87%) [WIN]
+          Hold: 11175 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 2 trades, 1W/1L, PnL: +$8.70
+    ASIA: 2 trades, $8.70
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-13 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:55] SHORT entry @ $3107.45
+          Pattern: Exhaustion, RSI: 75.3
+  [05:18] EXIT @ $3138.52 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 4385 bars
+
+  [06:28] SHORT entry @ $3132.09
+          Pattern: Exhaustion, RSI: 77.8
+  [14:36] EXIT @ $3163.41 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 8135 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [15:34] SHORT entry @ $3151.91
+          Pattern: Exhaustion, RSI: 76.4
+  [15:58] EXIT @ $3183.43 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 393 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 3 trades, 0W/3L, PnL: $-16.95
+    ASIA: 2 trades, $-11.30
+    EUROPE: 1 trades, $-5.65
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-14 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [03:43] SHORT entry @ $3337.62
+          Pattern: Exhaustion, RSI: 88.8
+  [16:13] EXIT @ $3371.00 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 12509 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 0W/1L, PnL: $-5.65
+    ASIA: 1 trades, $-5.65
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-15 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [01:01] SHORT entry @ $3334.18
+          Pattern: Exhaustion, RSI: 76.6
+  [09:41] EXIT @ $3367.52 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 8663 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [09:41] SHORT entry @ $3363.10
+          Pattern: Exhaustion, RSI: 81.5
+  [23:59] EXIT @ $3317.00 -- EOD
+          PnL: +$6.20 (+1.24%) [WIN]
+          Hold: 14330 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 2 trades, 1W/1L, PnL: +$0.55
+    ASIA: 1 trades, $-5.65
+    EUROPE: 1 trades, $6.20
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-16 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [01:36] SHORT entry @ $3315.25
+          Pattern: Exhaustion, RSI: 83.3
+  [23:59] EXIT @ $3294.77 -- EOD
+          PnL: +$2.44 (+0.49%) [WIN]
+          Hold: 22415 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 1W/0L, PnL: +$2.44
+    ASIA: 1 trades, $2.44
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-17 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [02:48] SHORT entry @ $3288.70
+          Pattern: Exhaustion, RSI: 77.0
+  [15:28] EXIT @ $3321.59 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 12679 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [15:39] SHORT entry @ $3324.42
+          Pattern: Exhaustion, RSI: 76.2
+  [23:59] EXIT @ $3308.87 -- EOD
+          PnL: +$1.69 (+0.34%) [WIN]
+          Hold: 8355 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 2 trades, 1W/1L, PnL: $-3.96
+    ASIA: 1 trades, $-5.65
+    EUROPE: 1 trades, $1.69
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-18 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:17] SHORT entry @ $3312.61
+          Pattern: Exhaustion, RSI: 76.0
+  [14:16] EXIT @ $3345.74 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 13994 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [14:18] SHORT entry @ $3338.28
+          Pattern: Exhaustion, RSI: 75.9
+  [23:59] EXIT @ $3282.77 -- EOD
+          PnL: +$7.66 (+1.53%) [WIN]
+          Hold: 9715 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 2 trades, 1W/1L, PnL: +$2.01
+    ASIA: 1 trades, $-5.65
+    EUROPE: 1 trades, $7.66
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-19 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:44] SHORT entry @ $3218.94
+          Pattern: Exhaustion, RSI: 79.1
+  [23:59] EXIT @ $3188.01 -- EOD
+          PnL: +$4.15 (+0.83%) [WIN]
+          Hold: 23283 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 1W/0L, PnL: +$4.15
+    ASIA: 1 trades, $4.15
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-20 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:40] SHORT entry @ $3186.88
+          Pattern: Exhaustion, RSI: 80.6
+  [08:13] EXIT @ $3091.27 -- TP
+          PnL: +$14.35 (+2.87%) [WIN]
+          Hold: 7556 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [13:01] SHORT entry @ $3109.88
+          Pattern: Exhaustion, RSI: 77.3
+  [15:03] EXIT @ $3016.58 -- TP
+          PnL: +$14.35 (+2.87%) [WIN]
+          Hold: 2041 bars
+
+  [15:32] SHORT entry @ $3030.63
+          Pattern: Exhaustion, RSI: 88.5
+  [22:33] EXIT @ $2939.71 -- TP
+          PnL: +$14.35 (+2.87%) [WIN]
+          Hold: 7028 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 3 trades, 3W/0L, PnL: +$43.05
+    ASIA: 1 trades, $14.35
+    EUROPE: 2 trades, $28.70
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-21 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:37] SHORT entry @ $2947.65
+          Pattern: Exhaustion, RSI: 86.9
+  [03:36] EXIT @ $2977.13 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 2991 bars
+
+  [04:05] SHORT entry @ $2983.27
+          Pattern: Exhaustion, RSI: 77.7
+  [15:18] EXIT @ $3013.10 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 11232 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [15:19] SHORT entry @ $3018.23
+          Pattern: Exhaustion, RSI: 90.6
+  [16:37] EXIT @ $2927.68 -- TP
+          PnL: +$14.35 (+2.87%) [WIN]
+          Hold: 1293 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 3 trades, 1W/2L, PnL: +$3.05
+    ASIA: 2 trades, $-11.30
+    EUROPE: 1 trades, $14.35
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-22 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:03] SHORT entry @ $2984.49
+          Pattern: Exhaustion, RSI: 87.1
+  [01:03] EXIT @ $3014.33 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 1003 bars
+
+  [01:14] SHORT entry @ $3016.04
+          Pattern: Exhaustion, RSI: 76.1
+  [15:24] EXIT @ $2925.56 -- TP
+          PnL: +$14.35 (+2.87%) [WIN]
+          Hold: 14177 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [15:42] SHORT entry @ $2929.29
+          Pattern: Exhaustion, RSI: 77.4
+  [15:45] EXIT @ $2958.58 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 47 bars
+
+  [15:46] SHORT entry @ $2957.96
+          Pattern: Exhaustion, RSI: 94.5
+  [23:59] EXIT @ $2951.21 -- EOD
+          PnL: +$0.49 (+0.10%) [WIN]
+          Hold: 8243 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 4 trades, 2W/2L, PnL: +$3.54
+    ASIA: 2 trades, $8.70
+    EUROPE: 2 trades, $-5.16
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-23 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [03:23] SHORT entry @ $2963.10
+          Pattern: Exhaustion, RSI: 78.2
+  [17:26] EXIT @ $2992.73 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 14065 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 0W/1L, PnL: $-5.65
+    ASIA: 1 trades, $-5.65
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-24 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:03] SHORT entry @ $2956.93
+          Pattern: Exhaustion, RSI: 76.0
+  [23:59] EXIT @ $2952.09 -- EOD
+          PnL: +$0.17 (+0.03%) [WIN]
+          Hold: 23964 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 1W/0L, PnL: +$0.17
+    ASIA: 1 trades, $0.17
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-25 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [01:57] SHORT entry @ $2953.40
+          Pattern: Exhaustion, RSI: 82.5
+  [18:13] EXIT @ $2864.80 -- TP
+          PnL: +$14.35 (+2.87%) [WIN]
+          Hold: 16274 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 1 trades, 1W/0L, PnL: +$14.35
+    ASIA: 1 trades, $14.35
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-26 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  [00:14] SHORT entry @ $2831.61
+          Pattern: Exhaustion, RSI: 84.6
+  [01:05] EXIT @ $2859.93 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 850 bars
+
+  [01:06] SHORT entry @ $2859.64
+          Pattern: Exhaustion, RSI: 82.3
+  [01:52] EXIT @ $2888.24 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 765 bars
+
+  [04:11] SHORT entry @ $2856.28
+          Pattern: Exhaustion, RSI: 80.7
+  [06:41] EXIT @ $2884.84 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 2501 bars
+
+  [06:49] SHORT entry @ $2888.42
+          Pattern: Exhaustion, RSI: 75.8
+  [08:22] EXIT @ $2917.30 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 1548 bars
+
+
+--- EUROPE (08:00-16:00 UTC) ---
+  [10:08] SHORT entry @ $2891.21
+          Pattern: Exhaustion, RSI: 81.2
+  [14:36] EXIT @ $2920.12 -- SL
+          PnL: $-5.65 (-1.13%) [LOSS]
+          Hold: 4473 bars
+
+  [15:15] SHORT entry @ $2943.77
+          Pattern: Exhaustion, RSI: 86.7
+  [23:59] EXIT @ $2928.90 -- EOD
+          PnL: +$1.88 (+0.38%) [WIN]
+          Hold: 8748 bars
+
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 6 trades, 1W/5L, PnL: $-26.37
+    ASIA: 4 trades, $-22.60
+    EUROPE: 2 trades, $-3.77
+    USA: 0 trades, $0.00
+
+============================================================
+=== 2026-01-27 ===
+============================================================
+
+--- ASIA (00:00-08:00 UTC) ---
+  No signals
+
+--- EUROPE (08:00-16:00 UTC) ---
+  No signals
+
+--- USA (16:00-24:00 UTC) ---
+  No signals
+
+>>> DAY SUMMARY: 0 trades, 0W/0L, PnL: +$0.00
+    ASIA: 0 trades, $0.00
+    EUROPE: 0 trades, $0.00
+    USA: 0 trades, $0.00

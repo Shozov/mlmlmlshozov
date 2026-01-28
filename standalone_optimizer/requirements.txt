@@ -1,0 +1,8 @@
+# March 2025 Optimizer — standalone
+# Под 32 vCPU / 16 GB RAM
+
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+tqdm>=4.66.0
+pyarrow>=14.0.0

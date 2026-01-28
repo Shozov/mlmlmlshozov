@@ -1,0 +1,60 @@
+# Crypto ML Futures Bot - Main Configuration
+
+# Data collection settings
+data:
+  symbol: "ETHUSDT"
+  interval: "1m"
+  exchange: "binance_futures"
+  # Number of months to download
+  months_to_download: 12
+  # Output format
+  output_format: "parquet"  # parquet (preferred) or csv
+  # Paths
+  dataset_dir: "./dataset"
+
+# Trading parameters
+trading:
+  # Risk:Reward ratio (fixed)
+  risk_reward_ratio: 3.0
+  # Default leverage
+  leverage: 10
+  # Margin mode: isolated or cross
+  margin_mode: "isolated"
+  # Maximum one position at a time
+  max_open_positions: 1
+
+# Fees and slippage
+costs:
+  # Taker fee in % (Binance Futures default: 0.04%)
+  taker_fee_pct: 0.04
+  # Maker fee in % (Binance Futures default: 0.02%)
+  maker_fee_pct: 0.02
+  # Slippage in basis points (1 bps = 0.01%)
+  slippage_bps: 5
+  # Use taker fee for conservative estimation
+  use_taker_fee: true
+
+# Backtest settings
+backtest:
+  # Intrabar priority: "conservative" (SL first) or "aggressive" (TP first)
+  intrabar_priority: "conservative"
+  # Initial capital in USDT
+  initial_capital: 10000.0
+
+# Frequency limits
+frequency:
+  # Target trades per hour (KPI, not hard limit)
+  target_trades_per_hour: 25
+  # Maximum trades per hour (hard limit, 0 = no limit)
+  max_trades_per_hour: 30
+  # Cooldown between trades in seconds (0 = no cooldown)
+  cooldown_seconds: 0
+
+# Logging
+logging:
+  level: "INFO"
+  format: "json"  # json or text
+  file: "./logs/bot.log"
+
+# Reproducibility
+seed: 42

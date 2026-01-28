@@ -1,0 +1,9 @@
+strategy,leverage,tp_pct,sl_pct,overrides_key,trades,wins,losses,liquidations,win_rate,total_pnl,profit_factor,max_drawdown,score
+SHORT_ETH_Overbought_v1,10,3.0,1.0,ob72_0.5_all_ex75_0.5_all_dv63_5_all_obr68_0.85_25.0_all,29,8,21,0,27.6,-1.35,0.94,11.0,10.25
+Exhaustion_Pattern,10,3.0,1.0,ob78_0.5_asia_europe_ex78_0.5_asia_europe_dv65_8_asia_europe_obr70_0.85_25.0_asi,67,20,47,0,29.9,2.95,1.05,21.5,29.75
+Divergence_Pattern,20,2.5,1.0,ob78_0.5_asia_europe_ex78_0.5_asia_europe_dv65_8_asia_europe_obr70_0.85_25.0_asi,59,21,38,0,35.6,11.3,1.13,36.8,34.9
+Divergence_Pattern,10,2.5,1.0,ob78_0.5_asia_europe_ex78_0.5_asia_europe_dv65_8_asia_europe_obr70_0.85_25.0_asi,59,21,38,0,35.6,5.65,1.13,18.4,29.25
+OB_Range_Pattern,20,3.0,1.0,ob72_0.5_all_ex75_0.5_all_dv63_5_all_obr68_0.85_25.0_all,48,14,34,0,29.2,1.6,1.02,29.1,20.8
+OB_Range_Pattern,10,3.0,1.0,ob72_0.5_all_ex75_0.5_all_dv63_5_all_obr68_0.85_25.0_all,48,14,34,0,29.2,0.8,1.02,14.55,20.0
+OB_Range_Pattern,10,3.0,1.0,ob78_0.5_asia_europe_ex78_0.5_asia_europe_dv65_8_asia_europe_obr70_0.85_25.0_asi,30,9,21,0,30.0,1.5,1.06,11.0,13.5
+Multi_Asset_COMBINED,10,2.5,1.0,ob72_0.5_all_ex75_0.5_all_dv63_5_all_obr68_0.85_25.0_all,45,14,31,0,31.1,-2.75,0.92,12.6,15.25

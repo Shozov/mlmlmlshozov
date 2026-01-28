@@ -1,0 +1,10 @@
+# Кэш и временные данные
+dataset/*.parquet
+dataset/_worker_*
+
+# Результаты прогонов
+runs/optimizer_*/
+
+# Python
+__pycache__/
+*.pyc

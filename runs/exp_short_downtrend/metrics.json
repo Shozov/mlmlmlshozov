@@ -1,0 +1,20 @@
+{
+  "test_auc": 0.5316624065403791,
+  "test_auc_downtrend": 0.5787724325744107,
+  "threshold": 0.36844088243133616,
+  "downtrend_filter": {
+    "pnl": -694.3138190274018,
+    "return_pct": -9.0497077231808,
+    "win_rate": 0.23214285714285715,
+    "total_trades": 56,
+    "profit_factor": 0.7101636666498149,
+    "max_drawdown_pct": 11.935101531041486
+  },
+  "no_filter": {
+    "pnl": -813.3068184253939,
+    "return_pct": -11.582145555315455,
+    "win_rate": 0.25,
+    "total_trades": 92
+  },
+  "breakeven_wr": 0.25
+}

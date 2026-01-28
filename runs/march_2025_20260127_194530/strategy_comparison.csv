@@ -1,0 +1,6 @@
+strategy,trades,wins,losses,liquidations,win_rate,total_pnl,profit_factor,max_drawdown,avg_duration_min
+SHORT_ETH_Overbought_v1,12,4,8,1,33.3,6.75,1.13,38.75,394.0
+Exhaustion_Pattern,50,16,34,2,32.0,-56.0,0.73,116.25,326.0
+Divergence_Pattern,39,10,29,1,25.6,-28.5,0.83,79.75,535.0
+OB_Range_Pattern,18,5,13,0,27.8,-3.5,0.95,43.25,570.0
+Multi_Asset_COMBINED,20,6,14,1,30.0,0.75,1.01,44.75,627.0

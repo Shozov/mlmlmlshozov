@@ -1,0 +1,22 @@
+{
+  "train_samples": 57408,
+  "test_samples": 24049,
+  "test_auc": 0.4886720040795132,
+  "threshold": 0.293817601628344,
+  "pnl": -1654.7666848237106,
+  "return_pct": -21.3939913343206,
+  "win_rate": 0.2302158273381295,
+  "total_trades": 139,
+  "winning_trades": 32,
+  "losing_trades": 107,
+  "liquidations": 0,
+  "profit_factor": 0.7004159119247994,
+  "max_drawdown_pct": 26.183132673236532,
+  "sharpe_ratio": -11.437676068514241,
+  "trades_per_day": 7.87411487018096,
+  "avg_bars_held": 44.798561151079134,
+  "final_equity": 7860.60086656794,
+  "total_fees": 968.7966562258048,
+  "breakeven_wr": 0.25,
+  "wr_vs_breakeven": -0.01978417266187049
+}

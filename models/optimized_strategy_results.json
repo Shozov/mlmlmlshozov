@@ -1,0 +1,22 @@
+[
+  {
+    "split_idx": 2,
+    "train_months": [
+      "2025-02",
+      "2025-03",
+      "2025-04"
+    ],
+    "test_months": [
+      "2025-07",
+      "2025-09",
+      "2025-11"
+    ],
+    "val_auc": 0.4896607327019187,
+    "backtest_pnl": -994.4595256158742,
+    "backtest_return": -11.360737542572624,
+    "backtest_win_rate": 0.15789473684210525,
+    "backtest_trades": 38,
+    "backtest_sharpe": -5.082026396671615,
+    "backtest_max_dd": 0.12925730549252584
+  }
+]

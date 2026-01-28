@@ -1,0 +1,13 @@
+{
+  "period": "Nov-Dec 2022",
+  "strategy": "SHORT ETH + LONG BTC",
+  "total_trades": 11,
+  "wins": 1,
+  "win_rate": 9.090909090909092,
+  "total_pnl": -42.14999999999999,
+  "eth_trades": 4,
+  "eth_pnl": -2.5999999999999996,
+  "btc_trades": 7,
+  "btc_pnl": -39.55,
+  "success": false
+}

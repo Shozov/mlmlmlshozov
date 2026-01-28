@@ -1,0 +1,19 @@
+{
+  "train_start": "2025-12-01",
+  "train_end": "2025-12-31",
+  "test_start": "2025-02-01",
+  "test_end": "2025-02-07",
+  "sl_pct": 1.0,
+  "tp_pcts": [
+    2.0,
+    2.5,
+    3.0
+  ],
+  "asia_start_hour": 0,
+  "asia_end_hour": 8,
+  "taker_fee_pct": 0.04,
+  "slippage_bps": 5,
+  "initial_capital": 10000.0,
+  "leverage": 10,
+  "margin_pct": 10.0
+}

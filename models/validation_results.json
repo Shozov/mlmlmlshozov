@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-01-26T17:30:39.760809",
+  "config": {
+    "model_type": "lightgbm",
+    "target_column": "target_long",
+    "num_boost_round": 500
+  },
+  "aggregated_metrics": {
+    "num_splits": 5,
+    "test_auc_mean": 0.4904728262011703,
+    "test_auc_std": 0.021175041162603745,
+    "test_precision_mean": 0.18552577228111858,
+    "test_precision_std": 0.07553871277979382,
+    "test_recall_mean": 0.16106354299946007,
+    "test_recall_std": 0.1516822070309405,
+    "test_f1_mean": 0.14660211722425318,
+    "test_f1_std": 0.08890185734113236
+  },
+  "split_results": [
+    {
+      "split_id": 0,
+      "train_months": [
+        "2025-01",
+        "2025-02",
+        "2025-11"
+      ],
+      "test_months": [
+        "2025-04",
+        "2025-05",
+        "2025-12"
+      ],
+      "train_metrics": {
+        "accuracy": 0.9473537054702148,
+        "precision": 0.9704244466282933,
+        "recall": 0.782321650884672,
+        "f1": 0.8662795555184226,
+        "auc": 0.9912903031333054,
+        "true_positives": 
